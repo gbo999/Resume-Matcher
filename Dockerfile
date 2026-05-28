@@ -78,7 +78,8 @@ WORKDIR /app/backend
 
 # Install Python dependencies
 RUN pip install .
-
+RUN python -m pip install --no-cache-dir --force-reinstall "onnxruntime==1.23.2"
+RUN python -m pip install --no-cache-dir --force-reinstall "cryptography==44.0.3"
 # ============================================
 # Frontend Setup
 # ============================================
